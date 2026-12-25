@@ -10,7 +10,7 @@ interface Aa {
         System.out.println("A says Hello");
     }
 
-    // Default methods are inherited by implementing cla+sses as instance methods
+    // Default methods are inherited by implementing classes as instance methods
     // and can be called via an object reference (or overridden if needed).
     default void late() {
         System.out.println("B says Hello");
